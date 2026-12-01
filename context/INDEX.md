@@ -7,7 +7,8 @@ Open the smallest set of files that answers the task. This keeps personal prefer
 | How an agent should collaborate, plan, or report | [agent-role.md](agent-role.md) |
 | Local folders, cloud tools, or application defaults | [environment.md](environment.md) |
 | Naming a file, folder, or project | [conventions/file-naming.md](conventions/file-naming.md) |
-| Kitty configuration or remembered shortcuts | [../references/kitty.md](../references/kitty.md) |
+| VS Code configuration, shortcuts, or remembered workflows | [../references/vscode.md](../references/vscode.md) |
+| Neovim commands, configuration, or remembered shortcuts | [../references/neovim.md](../references/neovim.md) |
 | Code style or project engineering preferences | [coding/README.md](coding/README.md) |
 | Potential improvements and experiments | [improvement-backlog.md](improvement-backlog.md) |
 

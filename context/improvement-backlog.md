@@ -7,7 +7,7 @@
 - [ ] Decide what is canonical in Git/Markdown versus Google Drive/Docs/Sheets.
 - [ ] Define a secure credential-management workflow without storing secrets in this repository.
 - [ ] Define backup and recovery expectations for local files, repositories, and critical cloud data.
-- [ ] Create a dotfiles/configuration repository for safe-to-version settings such as Kitty, shell, Git, VS Code, and Raycast.
+- [ ] Create a configuration repository for safe-to-version settings such as Git, VS Code, and Raycast.
 
 ## Agents
 
@@ -20,6 +20,6 @@
 ## Daily workflow
 
 - [ ] Document Firefox profile, bookmarks, extensions, and privacy choices.
-- [ ] Add personal Kitty shortcuts and configuration choices to [../references/kitty.md](../references/kitty.md).
+- [ ] Add personal VS Code shortcuts, extensions, and configuration choices to [../references/vscode.md](../references/vscode.md).
 - [ ] Document proven Raycast shortcuts or snippets.
 - [ ] Establish a weekly review for inbox, calendar, active projects, Drive, and agent experiments.

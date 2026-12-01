@@ -16,9 +16,8 @@ These locations describe intent, not a requirement to create or populate every f
 | Area | Tool |
 | --- | --- |
 | Browser | Firefox |
-| Editor | Visual Studio Code |
+| Primary development tool | Visual Studio Code |
 | Launcher and lightweight automation | Raycast |
-| Terminal | Kitty |
 | Music | Spotify |
 | Cloud storage | Google Drive |
 | Documents and spreadsheets | Google Docs and Google Sheets |
